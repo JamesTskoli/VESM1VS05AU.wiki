@@ -6,14 +6,16 @@ Rafþéttir heldur hleðslu með rafsviði(electric field), þau halda ekki leng
 
 5.2)
 
-Spurning: "Afhverju er heppilegt að nota rafþéttir með servo motor?"
+Spurning 1: "Afhverju er heppilegt að nota rafþéttir með servo motor?"
 
 Svar:
+Servo motorin getur gert villu ef það er keyrt beint frá arduino-inu, servoinn er að nota mikla orku, sérstaklega m0ikið í einu við ræsingu þessi orka getur haft arduinoið endurræst sig þegar undir svona mikið álag. 
+Þá með því að nota rafþéttirinn getur heldur það orku í sér og við notkun og ræsingu á servo motorinn grípur það í orku frá þéttinum og arduino báðum, mun minna álag þegar þéttirinn er til staðar.
 
 
-Spurning: "Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?"
+Spurning 2: "Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?"
 Svar: 90 gráður
 
 
-Spurning: "Í Controlling Servo with Potentiometer er map fallið notað. Útskýrðu hvernig fallið virkar og hvað allar (5) inntaksbreyturnar þýða."
-Svar:
+Spurning3: "Í Controlling Servo with Potentiometer er map fallið notað. Útskýrðu hvernig fallið virkar og hvað allar (5) inntaksbreyturnar þýða."
+Svar: 
