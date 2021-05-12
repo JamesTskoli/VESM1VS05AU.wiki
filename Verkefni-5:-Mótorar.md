@@ -65,29 +65,15 @@ Vélfærafræði, Prentara, Öryggismyndarvélar.
 
 5.4
 ---
+- **28BYJ-48 Stepper Motor og ULN2003 Driver að starfa:**
 
-Accelstepper og kóðinn:
-
-<img src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Accel.jpg width="750" height="400">
-
-<img src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/code.jpg width="750" height="400">
+ https://youtu.be/E_ECrYGxMCo (unlisted myndband)
 
 
-
-
-
-Tengingar:
+- Tenging:
 
 <img src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Setup.jpg width="750" height="400">
 
-
-
-
-
-28BYJ-48 Stepper Motor og ULN2003 Driver að starfa:
-
-
-https://youtu.be/E_ECrYGxMCo (unlisted myndband)
 
 
 Kóðar fyrir verklegt
