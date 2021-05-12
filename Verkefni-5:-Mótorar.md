@@ -7,6 +7,10 @@ Rafþéttir heldur hleðslu með rafsviði(electric field), þau halda ekki leng
 
 5.2
 ---
+Sweep: https://youtu.be/DPo78qYnlD8
+
+Potentiometer: https://youtu.be/HD6oPCSIas8
+
 1. **Spurning:**  "Afhverju er heppilegt að nota rafþéttir með servo motor?"
 
 - Servo motorin getur gert villu ef það er keyrt beint frá arduino-inu, servoinn er að nota mikla orku, sérstaklega m0ikið í einu við ræsingu þessi orka getur haft arduinoið endurræst sig þegar undir svona mikið álag. 
