@@ -78,6 +78,6 @@ Tengingar:
 
 28BYJ-48 Stepper Motor og ULN2003 Driver að starfa:
 
-(Link á unlisted myndbandi)
-https://youtu.be/E_ECrYGxMCo
+
+https://youtu.be/E_ECrYGxMCo (unlisted myndband)
 
