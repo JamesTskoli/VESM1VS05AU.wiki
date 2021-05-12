@@ -75,7 +75,9 @@ Tengingar:
 
 
 
+
 28BYJ-48 Stepper Motor og ULN2003 Driver að starfa:
 
-<gif src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Starfandi.jpg width="750" height="400">
+(Link á unlisted myndbandi)
+https://youtu.be/E_ECrYGxMCo
 
