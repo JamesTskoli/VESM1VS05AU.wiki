@@ -59,14 +59,23 @@ Vélfærafræði, Prentara, Öryggismyndarvélar.
 5.4) 
 
 Accelstepper og kóðinn:
-![](accel.jpg)
+
+<img src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Accel.jpg width="750" height="400">
+
+<img src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/code.jpg width="750" height="400">
+
 
 
 
 
 Tengingar:
 
+<img src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Setup.jpg width="750" height="400">
+
+
 
 
 28BYJ-48 Stepper Motor og ULN2003 Driver að starfa:
+
+<gif src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Starfandi.jpg width="750" height="400">
 
