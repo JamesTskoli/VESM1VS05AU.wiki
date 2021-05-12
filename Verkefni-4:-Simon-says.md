@@ -13,7 +13,7 @@ Frumgerð
 \
 \- **Myndband af brauðbretti**
 
--> https://youtu.be/FRdX5azxLpw
+-> https://youtu.be/-rh4aIXsjzQ
 
 
 
@@ -24,6 +24,12 @@ Vero
 -**Mynd af vero**
 
 <img src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/verk4%20vero%20mynd.jpg width="700" height="400">
+
+\
+\
+\- **Mynd af lóðun**
+
+<img src=https://github.com/JamesTskoli/VESM1VS05AU/blob/main/L%C3%B3%C3%B0un.jpg width="700" height="400">
 
 \
 \
