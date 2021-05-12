@@ -56,4 +56,16 @@ Skrefmotor er hentugt fyrir verkefni sem þarf nákvæma staðsetjun, endurtekni
 Vélfærafræði, Prentara, Öryggismyndarvélar.
 
 
-5.4)
+5.4) 
+
+Accelstepper og kóðinn:
+
+
+
+
+Tengingar:
+
+
+
+28BYJ-48 Stepper Motor og ULN2003 Driver að starfa:
+
