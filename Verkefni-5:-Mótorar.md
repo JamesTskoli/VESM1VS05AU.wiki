@@ -90,3 +90,11 @@ Tengingar:
 https://youtu.be/E_ECrYGxMCo (unlisted myndband)
 
 
+Kóðar fyrir verklegt
+---
+
+[Sweep](https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Sweepcode)
+
+[Potentiometer](https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Potentiometercode)
+
+[Accelstepper](https://github.com/JamesTskoli/VESM1VS05AU/blob/main/Accelsteppercode)
