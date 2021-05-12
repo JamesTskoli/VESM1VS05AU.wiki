@@ -59,6 +59,7 @@ Vélfærafræði, Prentara, Öryggismyndarvélar.
 5.4) 
 
 Accelstepper og kóðinn:
+![](accel.jpg)
 
 
 
